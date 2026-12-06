@@ -60,12 +60,6 @@ This is intentionally small: about 130 learned parameters. It trains in about
 
 ## 2. Hardware and environment setup
 
-### Target machine
-
-- Intel Core i3 (6th gen) or similar
-- 8 GB RAM
-- No GPU required
-- Python 3.12 (3.10+ should also work)
 
 ### Using the existing virtual environment
 
