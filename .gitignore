@@ -223,6 +223,6 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Project-specific generated artifacts
-models/*.npz
-models/*.json
-data/*.csv
+# models/*.npz
+# models/*.json
+# data/*.csv
